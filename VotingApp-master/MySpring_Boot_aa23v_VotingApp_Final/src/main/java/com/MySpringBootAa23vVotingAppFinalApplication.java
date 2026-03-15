@@ -42,7 +42,8 @@ public class MySpringBootAa23vVotingAppFinalApplication implements CommandLineRu
 		candidate1.setId(1);
 		candidate1.setCandidate("candidate1");
 		canRepo.save(candidate1);
-		
+	
+	
 		Candidate candidate2 = new Candidate();
 		candidate2.setId(2);
 		candidate2.setCandidate("candidate2");
